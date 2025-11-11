@@ -1,0 +1,126 @@
+/* ====== Estilos base ====== */
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f3f3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  transition: background 0.3s ease;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  margin: 0 0 20px 0;
+  color: #333;
+}
+
+h2 {
+  margin-top: 30px;
+  font-size: 18px;
+  color: #444;
+}
+
+.excuse-box {
+  background: #fafafa;
+  padding: 20px;
+  border-radius: 8px;
+  min-height: 70px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.4s ease, transform 0.4s ease, background 0.3s ease, color 0.3s ease;
+}
+
+.excuse-box.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.btn {
+  padding: 10px 15px;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: 0.2s ease;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+.btn-tema {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  padding: 5px;
+}
+
+/* ====== Historial ====== */
+.historial {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.historial li {
+  background: #efefef;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* ====== MODO OSCURO ====== */
+body.dark {
+  background: #1d1d1d;
+}
+
+body.dark .container {
+  background: #2a2a2a;
+  color: #f5f5f5;
+}
+
+body.dark h1,
+body.dark h2 {
+  color: #f5f5f5;
+}
+
+body.dark .excuse-box {
+  background: #3a3a3a;
+  border-color: #555;
+  color: #fff;
+}
+
+body.dark .historial li {
+  background: #3a3a3a;
+  color: #fff;
+}
+
+body.dark .btn-tema {
+  color: #fff;
+}
